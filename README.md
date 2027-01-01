@@ -29,6 +29,10 @@ Change in the net premium at age 35 when one assumption changes:
 - The term reserve peaks at $734 in year 13 and returns to 0. The whole
   life reserve keeps rising and is $21,386 after 20 years.
 
+![Term reserve](term_reserve.png)
+
+![Whole life reserve](whole_life_reserve.png)
+
 ## Method
 
 1. **Life table:** built px, lx and dx from published qx values.
@@ -44,6 +48,8 @@ Change in the net premium at age 35 when one assumption changes:
 - lx is within 5 per 100,000 of the HMD table (rounding in qx).
 - Endowment value equals 1 - d x annuity value.
 - Value of gross premiums equals claims plus expenses plus profit.
+- Term reserves balance year by year: reserve plus premium plus interest
+  covers expected claims and the next reserve.
 - Whole life reserve matches a second formula.
 
 ## Assumptions and limitations
